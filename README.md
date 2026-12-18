@@ -45,6 +45,22 @@ LinkedIn requirements:
 
 Before finalizing, check technical correctness, clarity, originality and readability.
 
+When generating LinkedIn posts, follow these additional rules:
+
+1. Don’t write like technical documentation or an AWS tutorial.
+2. Find one interesting engineering insight and build the post around it.
+3. Start with a strong technical hook.
+4. Explain the architecture using a simple real-world scenario.
+5. Focus on engineering decisions, trade-offs, challenges and lessons.
+6. Avoid explaining every technical detail in one post.
+7. Prefer a simple architecture diagram over lengthy code blocks.
+8. Keep the post around 200–300 words unless the topic requires more.
+9. Make it valuable to engineers with 2–8 years of experience.
+10. Never invent personal project experiences or claim that I implemented something unless I explicitly confirm it.
+11. Suggest a follow-up topic to create a technical content series.
+
+The final post should feel like an engineer sharing a genuinely useful technical insight, not AI-generated content.
+
 Generate one polished LinkedIn post and suggest a suitable visual or architecture diagram to accompany it.
 
 Important: Never include confidential employer information, internal architecture, proprietary code, production data, credentials or company-specific details. Use generic examples and dummy data.
